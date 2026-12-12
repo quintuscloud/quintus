@@ -41,6 +41,6 @@ Signed intents bind chain id, vault, nonce, policy version, target, value and `k
 
 ## Status
 
-Phase 01, unaudited. The Quintus vault contract is not deployed yet, so signed intents cannot be executed on-chain. Keep `keygen` output offline and on paper.
+Phase 01, internally audited. The Quintus vault contract is not deployed yet, so signed intents cannot be executed on-chain. Keep `keygen` output offline and on paper.
 
 MIT

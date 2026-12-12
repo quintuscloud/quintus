@@ -92,7 +92,7 @@ export function VaultPanel({ tx }: { tx: Tx }) {
       {rot && <div className="receipt-result eng-block"><div><ShieldCheck size={15}/> SLH-DSA ROTATION SIGNATURE · {rot.ok ? "VERIFIED" : "FAILED"}</div><span className="mono">{rot.bytes.toLocaleString()} B · {rot.ms} ms</span></div>}
     </>}
     {err && <div className="eng-alert bad"><ShieldAlert size={15}/><span>{err}</span></div>}
-    <p className="demo-warning">Unaudited Phase 01 engine. Test with small amounts only; do not move long-term savings into keys from this page until it has been independently reviewed.</p>
+    <p className="demo-warning">Phase 01 engine, internally audited. Test with small amounts first; the vault contract is not deployed yet.</p>
   </section>;
 }
 

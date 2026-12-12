@@ -53,6 +53,6 @@ npm run dev     # http://localhost:3000
 
 ## Status
 
-Unaudited. The vault contract is not deployed, so signed intents cannot be executed on-chain yet. Don't move long-term savings into keys from this code until it has been independently reviewed.
+Internally audited. The Phase 01 engine was reviewed in-house: key derivation checked against the official BIP-39 test vector, ML-DSA-65 signatures re-verified outside the browser, the decoder run against real Permit2, Universal Router and multicall transactions, and every scanner chain checked live. CI runs the tests on every push. The vault contract is not deployed yet, so signed intents cannot be executed on-chain. An external audit comes before the vault goes live.
 
 MIT
