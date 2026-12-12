@@ -1,6 +1,6 @@
 "use client";
 
-// Top bar: the $QAG contract address (from /api/token, set by the owner in /studio) and the X / GitHub / npm links.
+// Top bar: the $QNTS contract address (from /api/token, set by the owner in /studio) and the X / GitHub / npm links.
 // Until the CA is saved the pill reads "CA · Coming soon".
 import { useEffect, useState } from "react";
 import { Check, Copy } from "lucide-react";
@@ -9,7 +9,7 @@ export type TokenInfo = {
   live: boolean; ca: string | null; symbol: string; buy: string | null; chart: string | null; explorer: string;
   links: { x: string | null; github: string | null; npm: string | null };
 };
-const FALLBACK: TokenInfo = { live: false, ca: null, symbol: "QAG", buy: null, chart: null, explorer: "", links: { x: "https://x.com/quintusvault", github: "https://github.com/quintuscloud/quintus", npm: null } };
+const FALLBACK: TokenInfo = { live: false, ca: null, symbol: "QNTS", buy: null, chart: null, explorer: "", links: { x: "https://x.com/quintusvault", github: "https://github.com/quintuscloud/quintus", npm: null } };
 
 export function useToken() {
   const [t, setT] = useState<TokenInfo>(FALLBACK);

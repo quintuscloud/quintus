@@ -41,7 +41,7 @@ Key rotation is signed by the SLH-DSA recovery key over `keccak256(abi.encode(ke
 
 1. **Phase 01, Quantum Core** (this repo): offline PQ keys, decoder, exposure scanner. Next: the vault contract on Robinhood Chain (`rotatePQKey`, SLH-DSA recovery, duress lockdown, operator hook).
 2. **Phase 02, Guardian**: a scoped agent key with a contract-enforced daily cap and a pre-signed escape route. Never the master key.
-3. **Phase 03, MCP**: Quintus tools inside Claude Code, Cursor and other MCP clients. BYOK for everyone; hosted AI for $QAG holders (500K → Pro, 2M → Sovereign). No subscriptions.
+3. **Phase 03, MCP**: Quintus tools inside Claude Code, Cursor and other MCP clients. BYOK for everyone; hosted AI for $QNTS holders (500K → Pro, 2M → Sovereign). No subscriptions.
 
 No MCP package is published yet. Don't install anything that claims to be one until it is announced on quintus.cloud.
 

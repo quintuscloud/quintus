@@ -1,4 +1,4 @@
-// Quintus studio: the owner's settings for what the top bar shows (the $QAG contract address, buy link, X / GitHub / npm links)
+// Quintus studio: the owner's settings for what the top bar shows (the $QNTS contract address, buy link, X / GitHub / npm links)
 // and a read-only burn tracker. Server only. Nothing here holds a wallet key or sends a transaction.
 // Data lives in QUINTUS_DATA (/opt/quintus/data on the server, ./.data locally): token.json and secrets.json (0600).
 // The studio key is generated once into secrets.json; the owner reads it over ssh. It is never sent to the browser by the server.
@@ -43,7 +43,7 @@ export function gate(req: Request) {
 // ---------- settings ----------
 export type TokenConfig = { ca: string; symbol: string; buy: string; chart: string; x: string; github: string; npm: string };
 const DEFAULTS: TokenConfig = {
-  ca: "", symbol: "QAG", buy: "", chart: "",
+  ca: "", symbol: "QNTS", buy: "", chart: "",
   x: "https://x.com/quintusvault", github: "https://github.com/quintuscloud/quintus", npm: "https://www.npmjs.com/package/quintus-cli",
 };
 export const config = (): TokenConfig => ({ ...DEFAULTS, ...read<Partial<TokenConfig>>("token.json", {}) });

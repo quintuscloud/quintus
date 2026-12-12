@@ -1,6 +1,6 @@
 "use client";
 
-// The owner's studio: sets the $QAG contract address and the links the top bar shows. Owner only, by the studio key.
+// The owner's studio: sets the $QNTS contract address and the links the top bar shows. Owner only, by the studio key.
 // No wallet key is ever entered here and nothing here sends a transaction.
 import { useCallback, useEffect, useState } from "react";
 import { QuintusMark } from "@/components/quintus-mark";
@@ -78,7 +78,7 @@ export function Studio() {
         <>
           <section className="studio-card">
             <h2>Token</h2>
-            <p className="sub">Save the ${form.symbol || "QAG"} contract address once it is posted. It appears in the top bar of quintus.cloud with a copy button. Leave it empty and the top bar says “CA · Coming soon”.</p>
+            <p className="sub">Save the ${form.symbol || "QNTS"} contract address once it is posted. It appears in the top bar of quintus.cloud with a copy button. Leave it empty and the top bar says “CA · Coming soon”.</p>
             <form onSubmit={save}>
               <div className="row">
                 <div className="grow"><label htmlFor="ca">Contract address</label><input id="ca" value={form.ca} spellCheck={false} placeholder="0x…" onChange={(e) => setForm({ ...form, ca: e.target.value })} /></div>
