@@ -25,6 +25,8 @@ npx quintus-cli decode 0x095ea7b3…           # what does this transaction real
 npx quintus-cli verify quintus-signed-….json # check a signature exported from quintus.cloud
 ```
 
+The CLI is also on GitHub Packages as [`@quintuscloud/quintus-cli`](https://github.com/quintuscloud/quintus/pkgs/npm/quintus-cli). See [`cli/README.md`](cli/README.md#install).
+
 ## Signed intents
 
 ```

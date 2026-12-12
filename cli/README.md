@@ -6,6 +6,23 @@ Post-quantum tools for Robinhood Chain, from [Quintus](https://quintus.cloud).
 npx quintus-cli scan 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
 ```
 
+### Install
+
+From npm:
+
+```sh
+npm install -g quintus-cli
+```
+
+From GitHub Packages, as [`@quintuscloud/quintus-cli`](https://github.com/quintuscloud/quintus/pkgs/npm/quintus-cli). GitHub's npm registry asks for a login even for public packages, so add a GitHub token with `read:packages` once:
+
+```sh
+npm login --scope=@quintuscloud --auth-type=legacy --registry=https://npm.pkg.github.com
+npm install -g @quintuscloud/quintus-cli
+```
+
+Both are built from `cli/` in this repo by [`publish-cli`](../.github/workflows/publish-cli.yml); the same code, the same `quintus` command.
+
 | Command | What it does | Network |
 |---|---|---|
 | `quintus scan <address>` | Is the address's public key already on-chain? EVM (Robinhood Chain, Ethereum, Base, Arbitrum) or Bitcoin (P2PKH, P2SH, P2WPKH, Taproot). | public RPC / blockstream.info |

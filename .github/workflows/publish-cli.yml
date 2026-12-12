@@ -1,0 +1,32 @@
+name: publish-cli
+# Publishes quintus-cli to GitHub Packages as @quintuscloud/quintus-cli.
+# Runs on a tag like cli-v0.1.0, or by hand from the Actions tab. Uses the workflow's own GITHUB_TOKEN; no stored secrets.
+on:
+  push:
+    tags: ["cli-v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: cli } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://npm.pkg.github.com
+          scope: "@quintuscloud"
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+        env: { QUINTUS_NET: "1" }
+      - name: Publish @quintuscloud/quintus-cli
+        run: |
+          npm pkg set name=@quintuscloud/quintus-cli
+          npm pkg set publishConfig.registry=https://npm.pkg.github.com
+          npm publish --ignore-scripts
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

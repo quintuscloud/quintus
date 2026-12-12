@@ -7,3 +7,4 @@ cli/src/engine
 *.tsbuildinfo
 .DS_Store
 .env*
+.data
