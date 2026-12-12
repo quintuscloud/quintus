@@ -1,0 +1,9 @@
+node_modules
+.next
+.next-prod
+.deploy
+cli/dist
+cli/src/engine
+*.tsbuildinfo
+.DS_Store
+.env*
