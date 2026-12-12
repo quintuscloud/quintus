@@ -4,11 +4,11 @@
 <p align="center">Post-quantum security for Robinhood Chain. Start with the keys.</p>
 <p align="center">
   <a href="https://x.com/quintusvault"><img src="https://img.shields.io/badge/X-@quintusvault-111?logo=x" alt="X @quintusvault"></a>
-  <a href="https://github.com/quintuscloud/quintus/pkgs/npm/quintus-cli"><img src="https://img.shields.io/badge/quintus--cli-0.1.0-c9a14a" alt="quintus-cli 0.1.0"></a>
+  <a href="https://www.npmjs.com/package/quintus-cli"><img src="https://img.shields.io/npm/v/quintus-cli?color=c9a14a&label=npm%20quintus-cli" alt="npm quintus-cli"></a>
   <img src="https://img.shields.io/badge/ML--DSA--65%20%C2%B7%20SLH--DSA--128s-NIST%20FIPS%20204%2F205-111" alt="NIST FIPS 204, 205">
   <img src="https://img.shields.io/badge/Robinhood%20Chain-4663-111" alt="Robinhood Chain 4663">
 </p>
-<p align="center"><a href="https://quintus.cloud">quintus.cloud</a> · <a href="https://x.com/quintusvault">X @quintusvault</a> · <a href="https://github.com/quintuscloud/quintus/pkgs/npm/quintus-cli">quintus-cli</a></p>
+<p align="center"><a href="https://quintus.cloud">quintus.cloud</a> · <a href="https://x.com/quintusvault">X @quintusvault</a> · <a href="https://www.npmjs.com/package/quintus-cli">npm quintus-cli</a></p>
 
 Every wallet that has ever sent a transaction has published its ECDSA public key. A large enough quantum computer turns that public key back into the private key. Quintus is built in layers, starting with the part that matters first: the keys.
 
