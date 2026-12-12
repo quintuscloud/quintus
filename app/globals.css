@@ -882,3 +882,12 @@ button.ca-pill:active { transform: scale(.98); }
 /* the seal is the Quintus mark itself */
 .seal svg.seal-mark { width: 72%; height: auto; stroke: none; color: #c9a85c; filter: drop-shadow(0 0 18px rgb(226 195 122 / 18%)); }
 .spec-foot .seal svg.seal-mark { width: 100%; }
+
+/* top bar: never wrap a link; make room for the CA pill + icons on laptop widths */
+.nav-links a, .back-link, .nav-cta { white-space: nowrap; }
+@media (max-width: 1360px) { .nav-inner .chain-badge { display: none; } .nav-links { gap: 22px; margin-right: 12px; } .nav-inner { gap: 16px; } }
+@media (max-width: 1180px) { .topbar.in-app .nav-links { gap: 16px; } .topbar.in-app .nav-links a { font-size: 11px; } .topbar.in-app .nav-actions > .social-links { display: none; } }
+@media (max-width: 1080px) and (min-width: 681px) { .nav-links { gap: 14px; } .nav-links a { font-size: 11px; } }
+@media (max-width: 900px) and (min-width: 681px) { .ca-pill .ca-addr, .ca-pill .soon-text { display: none; } .ca-pill.soon::after { content: "Soon"; } .ca-buy { display: none; } .nav-links { gap: 12px; margin-right: 4px; } .nav-links a { font-size: 10.5px; } .nav-actions { gap: 6px; } .topbar.in-app .back-link { font-size: 0; gap: 0; } }
+@media (max-width: 780px) and (min-width: 681px) { .nav-actions > .social-links { display: none; } .nav-links { gap: 10px; } }
+@media (max-width: 780px) and (min-width: 681px) { .topbar.in-app .nav-cta { display: none; } }
