@@ -6,7 +6,7 @@
 import { getAddress, isAddress } from "viem";
 
 export const EVM_CHAINS = [
-  { id: 4663, name: "Robinhood Chain", rpc: "https://rpc.mainnet.chain.robinhood.com", explorer: "https://explorer.robinhood.com/address/" },
+  { id: 4663, name: "Robinhood Chain", rpc: "https://rpc.mainnet.chain.robinhood.com", explorer: "https://robinhoodchain.blockscout.com/address/" },
   { id: 1, name: "Ethereum", rpc: "https://ethereum-rpc.publicnode.com", explorer: "https://etherscan.io/address/" },
   { id: 8453, name: "Base", rpc: "https://mainnet.base.org", explorer: "https://basescan.org/address/" },
   { id: 42161, name: "Arbitrum One", rpc: "https://arb1.arbitrum.io/rpc", explorer: "https://arbiscan.io/address/" },
